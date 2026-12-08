@@ -7,7 +7,14 @@ public class Ct175PasswordScore {
     }
 
     static int solution(String[] passwords) {
-        // 여기에 작성
+        int answer = 0;
+        for (String p : passwords) {
+            String lower = p.toLowerCase();
+            if (!lower.contains("pw")) {
+                answer += 500;
+            }
+        }
+        return answer;
 
 
     }
