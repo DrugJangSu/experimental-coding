@@ -20,6 +20,7 @@ public class Ct178PaintOver {
         System.out.println(solution(8, 4, new int[]{2, 3, 6}));      // 2
         System.out.println(solution(5, 4, new int[]{1, 3}));         // 1
         System.out.println(solution(4, 1, new int[]{1, 2, 3, 4}));   // 4
+        System.out.println(solution(12, 4, new int[]{2, 3, 10}));   // 2
     }
 
     static int solution(int n, int m, int[] section) {
