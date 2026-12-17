@@ -14,5 +14,10 @@ fun main() {
 
     println(postId)
     println(enabled)
+//    loginId = "shop02" // Kotlin: 'val' cannot be reassigned.
+//    page = "2" // Kotlin: Assignment type mismatch: actual type is 'String', but 'Int' was expected.
+
+//    println("코틀린")
+//    print("코틀린\n")
 
 }
