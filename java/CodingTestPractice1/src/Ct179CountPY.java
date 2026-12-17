@@ -39,6 +39,5 @@ public class Ct179CountPY {
             return true;
         }
         return false;
-
     }
 }
