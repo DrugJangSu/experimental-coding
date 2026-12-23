@@ -25,6 +25,7 @@ fun main() {
     println(add(2, 3))          // 5
     println(double(4))          // 8
     println(statusText(200))    // 조회 성공
+    println(statusText(404))    // 게시글 없음
     println(statusText(500))    // 기타 응답
-    greet("kim")                // 안녕, kim
+    greet("kim")        // 안녕, kim
 }
