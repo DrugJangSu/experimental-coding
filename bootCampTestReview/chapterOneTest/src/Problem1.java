@@ -24,11 +24,5 @@ public class Problem1 {
         System.out.println("cookie=" + cookie);
         System.out.println("water=" + water);
         System.out.println("totol=" + total);
-
-
-
     }
-
-
-
 }
