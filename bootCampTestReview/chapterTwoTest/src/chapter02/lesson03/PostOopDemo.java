@@ -16,6 +16,9 @@ public class PostOopDemo {
         first.print();
         second.print();
         System.out.println("count=" + Post.getCount());
+        NoticePost notice = new NoticePost("closed", "no class", "cafeteria");
+        notice.print();
+        System.out.println("count=" + Post.getCount());
 
     }
 }
