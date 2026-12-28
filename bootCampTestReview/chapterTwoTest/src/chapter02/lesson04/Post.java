@@ -27,5 +27,4 @@ public class Post {
         System.out.println("title=" + title);
         System.out.println("body=" + body);
     }
-
 }

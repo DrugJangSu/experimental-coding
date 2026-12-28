@@ -13,5 +13,4 @@ public class NoticePost extends Post {
         System.out.println("place=" + place);
         super.print();
     }
-
 }
