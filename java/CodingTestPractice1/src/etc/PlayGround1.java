@@ -45,6 +45,7 @@ public class PlayGround1 {
 //        String a = "Hello Java";
 //        System.out.println(a.substring(0, 4));
 //        System.out.println(a.substring(0, 5));
+//        System.out.println(a.substring(2, 6));
 
         // toUpperCase
 //        String a = "Hello Java";
@@ -89,6 +90,31 @@ public class PlayGround1 {
 //
 //        System.out.printf("I eat %d apples.", 3);
 //        System.out.printf("I eat %d bananas.", 5);
+
+        // StringBuffer
+        StringBuffer sb = new StringBuffer();
+        sb.append("hello");
+        sb.append(" ");
+        sb.append("jump to java");
+        String result = sb.toString();
+        System.out.println(result);
+
+        String result2 = "";
+        result2 += "hello";
+        result2 += " ";
+        result2 += "jump to java";
+        System.out.println(result2);
+
+        // insert
+        StringBuffer sb2 = new StringBuffer();
+        sb2.append(" jump to java");
+        sb2.insert(0, "hello");
+        System.out.println(sb2.toString());
+
+        // substring
+        StringBuffer sb3 = new StringBuffer();
+        sb3.append("Hello jump to java");
+        System.out.println(sb3.substring(0, 4));
 
 
     }
