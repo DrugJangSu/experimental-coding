@@ -92,29 +92,44 @@ public class PlayGround1 {
 //        System.out.printf("I eat %d bananas.", 5);
 
         // StringBuffer
-        StringBuffer sb = new StringBuffer();
-        sb.append("hello");
-        sb.append(" ");
-        sb.append("jump to java");
-        String result = sb.toString();
-        System.out.println(result);
-
-        String result2 = "";
-        result2 += "hello";
-        result2 += " ";
-        result2 += "jump to java";
-        System.out.println(result2);
+//        StringBuffer sb = new StringBuffer();
+//        sb.append("hello");
+//        sb.append(" ");
+//        sb.append("jump to java");
+//        String result = sb.toString();
+//        System.out.println(result);
+//
+//        String result2 = "";
+//        result2 += "hello";
+//        result2 += " ";
+//        result2 += "jump to java";
+//        System.out.println(result2);
 
         // insert
-        StringBuffer sb2 = new StringBuffer();
-        sb2.append(" jump to java");
-        sb2.insert(0, "hello");
-        System.out.println(sb2.toString());
+//        StringBuffer sb2 = new StringBuffer();
+//        sb2.append(" jump to java");
+//        sb2.insert(0, "hello");
+//        System.out.println(sb2.toString());
 
         // substring
-        StringBuffer sb3 = new StringBuffer();
-        sb3.append("Hello jump to java");
-        System.out.println(sb3.substring(0, 4));
+//        StringBuffer sb3 = new StringBuffer();
+//        sb3.append("Hello jump to java");
+//        System.out.println(sb3.substring(0, 4));
+
+
+
+//        int[] odds = {1, 3, 5, 7, 9};
+//        String[] weeks = {"월", "화", "수", "목", "금", "토", "일"};
+//        System.out.println(weeks[3]);
+
+//        for (int i = 0; i < weeks.length; i++) {
+//            System.out.println(weeks[i]);
+//        }
+
+//        System.out.println(weeks[7]); // ArrayIndexOutOfBoundsException
+//        System.out.println(weeks[6]);
+
+
 
 
     }
