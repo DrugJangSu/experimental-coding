@@ -1,5 +1,8 @@
 package etc;
 
+import java.util.Arrays;
+import java.util.Locale;
+
 public class PlayGround1 {
     public static void main(String[] args) {
         /// 문자열 내장 메서드
@@ -15,6 +18,47 @@ public class PlayGround1 {
 //        System.out.println(a.equals(b));
 //        System.out.println(a == b);
 
+        // indexOf
+//        String a = "Hello Java";
+//        System.out.println(a.indexOf("Java"));
+
+        // contains
+//        String a = "Hello Java";
+//        System.out.println(a.contains("Java"));
+//        System.out.println(a.contains("Hello"));
+//        System.out.println(a.contains("Python"));
+
+        // charAt
+//        String a = "Hello Java";
+//        System.out.println(a.charAt(6));
+//        System.out.println(a.charAt(5));
+//        System.out.println(a.charAt(4));
+//        System.out.println(a.charAt(10)); // error
+
+        // replaceAll
+//        String a = "Hello Java";
+//        System.out.println(a.replaceAll("Java", "World"));
+//        System.out.println(a.replaceAll("Java", "Python"));
+//        System.out.println(a.replaceAll("Hello", "GoodBye"));
+
+        // substring
+//        String a = "Hello Java";
+//        System.out.println(a.substring(0, 4));
+//        System.out.println(a.substring(0, 5));
+
+        // toUpperCase
+//        String a = "Hello Java";
+//        System.out.println(a.toUpperCase());
+//        System.out.println(a.toLowerCase());
+
+        // split
+        String a = "a:b:c:d";
+        String[] result = a.split(":");
+        System.out.println(Arrays.toString(result));
+
+        String b = "a b c d";
+        String[] result2 = b.split(" ");
+        System.out.println(Arrays.toString(result2));
 
 
     }
