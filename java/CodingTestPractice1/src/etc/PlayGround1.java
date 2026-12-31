@@ -61,18 +61,34 @@ public class PlayGround1 {
 //        System.out.println(Arrays.toString(result2));
 
         // String.format
-        System.out.println(String.format("I eat %d apples.", 3));
-        System.out.println(String.format("I eat %d apples.", 10));
+//        System.out.println(String.format("I eat %d apples.", 3));
+//        System.out.println(String.format("I eat %d apples.", 10));
+//
+//        System.out.println(String.format("I eat %s apples.", "five"));
+//        System.out.println(String.format("I eat %s apples.", "ten"));
+//
+//        int number = 3;
+//        System.out.println(String.format("I eat %d apples.", number));
+//
+//        int number2 = 10;
+//        String day = "three";
+//        System.out.println(String.format("I ate %d apples. So I was sick for %s days.", number2, day));
+//        System.out.println(String.format("I was sick for %s days. It's because I ate %d apples", day, number));
+//
+//        System.out.println(String.format("I have %s apples", 3));
+//        System.out.println(String.format("I have %s apples", 3.234));
 
-        System.out.println(String.format("I eat %s apples.", "five"));
-        System.out.println(String.format("I eat %s apples.", "ten"));
-
-        int number = 3;
-        System.out.println(String.format("I eat %d apples.", number));
-
-        int number2 = 10;
-        String day = "three";
-        System.out.println(String.format("I ate %d apples. So I was sick for %s days.", number2, day));
+//        System.out.println(String.format("%10s", "hi."));
+//        System.out.println(String.format("%-10sjane.", "hi"));
+//        System.out.println(String.format("%.4f", 3.42134234));
+//        System.out.println(String.format("%10.4f", 3.42134234));
+//        System.out.println(String.format("%10.4f", 354.42134234));
+//        System.out.println(String.format("%3.4f", 354.42134234));
+//        System.out.println(String.format("%3f", 354.42134234));
+//        System.out.println(String.format("%5f", 354.42134234));
+//
+//        System.out.printf("I eat %d apples.", 3);
+//        System.out.printf("I eat %d bananas.", 5);
 
 
     }
