@@ -2,6 +2,7 @@ package etc;
 
 import java.util.Arrays;
 import java.util.Locale;
+import java.util.ArrayList;
 
 public class PlayGround1 {
     public static void main(String[] args) {
@@ -128,6 +129,54 @@ public class PlayGround1 {
 
 //        System.out.println(weeks[7]); // ArrayIndexOutOfBoundsException
 //        System.out.println(weeks[6]);
+//      //get
+//        ArrayList pitches = new ArrayList();
+//        pitches.add("138");
+//        pitches.add("129");
+//        pitches.add("142");
+//        System.out.println(pitches.get(1));
+//        System.out.println(pitches.get(2));
+//
+//        //size
+//        System.out.println(pitches.size());
+//
+//        //contains
+//        System.out.println(pitches.contains("142"));
+//
+//        //remove
+//        System.out.println(pitches.remove("129"));
+//        System.out.println(pitches.remove(0));
+//
+//        ArrayList pitches = new ArrayList();
+//        pitches.add("138");
+//        pitches.add("129");
+//
+//        String one = (String) pitches.get(0);
+//        String two = (String) pitches.get(1);
+
+//        ArrayList<String> pitches = new ArrayList<>();
+//        pitches.add("138");
+//        pitches.add("129");
+//
+//        String one = pitches.get(0);
+//        String two = pitches.get(1);
+
+        String[] data = {"138", "129", "142"};
+        ArrayList<String> pitches = new ArrayList<>(Arrays.asList(data));
+        System.out.println(pitches);
+        String result = "";
+        for (int i = 0; i < pitches.size(); i++) {
+            result += pitches.get(i);
+            result += ",";
+        }
+        result = result.substring(0, result.length() -1);
+        System.out.println(result);
+
+
+
+
+
+
 
 
 
