@@ -52,13 +52,27 @@ public class PlayGround1 {
 //        System.out.println(a.toLowerCase());
 
         // split
-        String a = "a:b:c:d";
-        String[] result = a.split(":");
-        System.out.println(Arrays.toString(result));
+//        String a = "a:b:c:d";
+//        String[] result = a.split(":");
+//        System.out.println(Arrays.toString(result));
 
-        String b = "a b c d";
-        String[] result2 = b.split(" ");
-        System.out.println(Arrays.toString(result2));
+//        String b = "a b c d";
+//        String[] result2 = b.split(" ");
+//        System.out.println(Arrays.toString(result2));
+
+        // String.format
+        System.out.println(String.format("I eat %d apples.", 3));
+        System.out.println(String.format("I eat %d apples.", 10));
+
+        System.out.println(String.format("I eat %s apples.", "five"));
+        System.out.println(String.format("I eat %s apples.", "ten"));
+
+        int number = 3;
+        System.out.println(String.format("I eat %d apples.", number));
+
+        int number2 = 10;
+        String day = "three";
+        System.out.println(String.format("I ate %d apples. So I was sick for %s days.", number2, day));
 
 
     }
