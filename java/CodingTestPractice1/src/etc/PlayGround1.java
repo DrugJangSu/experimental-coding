@@ -196,19 +196,25 @@ public class PlayGround1 {
 //        posts.sort(Comparator.comparing(Post::getTitle));  // 글을 제목 기준으로
 
 
-        HashMap<String, String> map = new HashMap<>();
-        map.put("people", "사람");
-        map.put("baseball", "야구");
-        System.out.println(map.get("people"));
-        System.out.println(map.containsKey("people")); // true
+//        HashMap<String, String> map = new HashMap<>();
+//        map.put("people", "사람");
+//        map.put("baseball", "야구");
+//        System.out.println(map.get("people"));
+//        System.out.println(map.containsKey("people")); // true
 
 //        System.out.println(map.size());
 //        System.out.println(map.remove("baseball"));
 //        System.out.println(map.containsKey("baseball")); // false
-        System.out.println(map.size());
+//        System.out.println(map.size());
 
-        System.out.println(map.keySet());
-        System.out.println(map.values());
+//        System.out.println(map.keySet());
+//        System.out.println(map.values());
+
+
+        HashSet<String> set = new HashSet<>();
+        System.out.println(set);
+
+
 
 
     }
