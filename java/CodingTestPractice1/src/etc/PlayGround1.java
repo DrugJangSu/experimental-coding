@@ -1,6 +1,5 @@
 package etc;
-
-import printmix.Post;
+import com.sun.security.jgss.GSSUtil;
 
 import java.util.*;
 
@@ -195,6 +194,20 @@ public class PlayGround1 {
 //        pitches.sort(Comparator.naturalOrder());   // 작은 것부터
 //        pitches.sort(Comparator.reverseOrder());   // 큰 것부터
 //        posts.sort(Comparator.comparing(Post::getTitle));  // 글을 제목 기준으로
+
+
+        HashMap<String, String> map = new HashMap<>();
+        map.put("people", "사람");
+        map.put("baseball", "야구");
+        System.out.println(map.get("people"));
+        System.out.println(map.containsKey("people")); // true
+
+        System.out.println(map.size());
+        System.out.println(map.remove("baseball"));
+        System.out.println(map.containsKey("baseball")); // false
+        System.out.println(map.size());
+
+
 
     }
 }
