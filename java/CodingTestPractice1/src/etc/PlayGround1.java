@@ -202,11 +202,13 @@ public class PlayGround1 {
         System.out.println(map.get("people"));
         System.out.println(map.containsKey("people")); // true
 
-        System.out.println(map.size());
-        System.out.println(map.remove("baseball"));
-        System.out.println(map.containsKey("baseball")); // false
+//        System.out.println(map.size());
+//        System.out.println(map.remove("baseball"));
+//        System.out.println(map.containsKey("baseball")); // false
         System.out.println(map.size());
 
+        System.out.println(map.keySet());
+        System.out.println(map.values());
 
 
     }
