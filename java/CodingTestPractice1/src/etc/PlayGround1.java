@@ -1,8 +1,8 @@
 package etc;
 
-import java.util.Arrays;
-import java.util.Locale;
-import java.util.ArrayList;
+import printmix.Post;
+
+import java.util.*;
 
 public class PlayGround1 {
     public static void main(String[] args) {
@@ -172,7 +172,7 @@ public class PlayGround1 {
 //        result = result.substring(0, result.length() -1);
 //        System.out.println(result);
 
-        ArrayList<String> pitches = new ArrayList<>(Arrays.asList("138", "129", "142"));
+//        ArrayList<String> pitches = new ArrayList<>(Arrays.asList("138", "129", "142"));
 //        String result = "";
 //        for (int i = 0; i < pitches.size(); i++) {
 //            result += pitches.get(i);
@@ -180,10 +180,21 @@ public class PlayGround1 {
 //        }
 //        result = result.substring(0, result.length() -1);
 //        System.out.println(result);
+//
+//        String result = String.join(",", pitches);
+//        System.out.println(result);
 
-        String result = String.join(",", pitches);
-        System.out.println(result);
+//        ArrayList<String> pitches = new ArrayList<>(Arrays.asList("138", "129", "142"));
+//        pitches.sort(Comparator.naturalOrder());
+//        System.out.println(pitches);
 
+//        Collections.sort(pitches);                    // 예전부터 쓰던 방법
+//        pitches.sort(null);                           // null = 기본 순서
+//        pitches.sort(Comparator.naturalOrder());      // 기본 순서라고 이름으로 적음
+
+//        pitches.sort(Comparator.naturalOrder());   // 작은 것부터
+//        pitches.sort(Comparator.reverseOrder());   // 큰 것부터
+//        posts.sort(Comparator.comparing(Post::getTitle));  // 글을 제목 기준으로
 
     }
 }
