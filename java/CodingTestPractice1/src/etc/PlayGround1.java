@@ -161,15 +161,27 @@ public class PlayGround1 {
 //        String one = pitches.get(0);
 //        String two = pitches.get(1);
 
-        String[] data = {"138", "129", "142"};
-        ArrayList<String> pitches = new ArrayList<>(Arrays.asList(data));
-        System.out.println(pitches);
-        String result = "";
-        for (int i = 0; i < pitches.size(); i++) {
-            result += pitches.get(i);
-            result += ",";
-        }
-        result = result.substring(0, result.length() -1);
+//        String[] data = {"138", "129", "142"};
+//        ArrayList<String> pitches = new ArrayList<>(Arrays.asList(data));
+//        System.out.println(pitches);
+//        String result = "";
+//        for (int i = 0; i < pitches.size(); i++) {
+//            result += pitches.get(i);
+//            result += ",";
+//        }
+//        result = result.substring(0, result.length() -1);
+//        System.out.println(result);
+
+        ArrayList<String> pitches = new ArrayList<>(Arrays.asList("138", "129", "142"));
+//        String result = "";
+//        for (int i = 0; i < pitches.size(); i++) {
+//            result += pitches.get(i);
+//            result += ",";
+//        }
+//        result = result.substring(0, result.length() -1);
+//        System.out.println(result);
+
+        String result = String.join(",", pitches);
         System.out.println(result);
 
 
